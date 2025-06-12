@@ -3,14 +3,17 @@
   <!-- <PostContainer /> --> 
   <!-- <CounterOptions /> --> 
   <!-- <CounterCompositions /> -->
-   <ExampleSelective />
+  <!-- <ExampleSelective /> -->
+  <ExampleFor />
 </template>
 
 <script lang="ts" setup>
 // import PostContainer from './components/PostContainer.vue';
 // import CounterOptions from './components/CounterOptions.vue';
 // import CounterCompositions from './components/CounterCompositions.vue';
-import ExampleSelective from './components/ExampleSelective.vue';
+// import ExampleSelective from './components/ExampleSelective.vue';
+
+import ExampleFor from './components/ExampleFor.vue';
 </script>
 
 <style>
