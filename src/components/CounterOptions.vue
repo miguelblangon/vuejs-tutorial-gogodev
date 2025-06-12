@@ -1,0 +1,24 @@
+<template>
+    <h3>{{ counter }}</h3>
+    <button @click="addCounter">Incrementar</button>
+</template>
+
+
+<script lang="ts">
+import { defineComponent } from 'vue';
+export default defineComponent({
+    name:'CounterOptions',
+    // components: {MiComponente1,MiComponente2,MiComponente3,MiComponenteN}, Para usar los componentes habria que importarlos previamente mediante un import
+    data(){ 
+        let counter=0;
+        return {counter}
+    },
+    methods:{
+        addCounter(){ this.counter++; }
+    }, 
+})
+</script>
+
+
+
+
