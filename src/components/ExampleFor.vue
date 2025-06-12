@@ -1,14 +1,37 @@
 <template>
     <h1>Lista de paises</h1>
 <ul>
-    <li v-for="(country,index) in countries" :key="index">{{ country }}</li>
+    <li v-for="country in countries" :key="country.code">{{ country.name }}</li>
 </ul>
 </template>
 
 <script lang="ts" setup>
 import { Ref,ref } from 'vue';
-let countries:Ref<Array<string>>=ref([
-    'España','Alemania','Brasil','Italia','Fracia'
+interface IContruies{
+    code:string,
+    name:string
+}
+let countries:Ref<Array<IContruies>>=ref([
+    {
+        code:'es',
+        name:'España'
+    },
+    {
+        code:'al',
+        name:'Alemania'
+    },
+    {
+        code:'br',
+        name:'Brasil'
+    }, 
+    {
+        code:'it',
+        name:'Italia'
+    }, 
+    {
+        code:'fr',
+        name:'Fracia'
+    },
 ])
 
 
