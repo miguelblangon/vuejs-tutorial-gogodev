@@ -4,7 +4,8 @@
   <!-- <CounterOptions /> --> 
   <!-- <CounterCompositions /> -->
   <!-- <ExampleSelective /> -->
-  <ExampleFor />
+  <!-- <ExampleFor /> -->
+  <ClassBind />
 </template>
 
 <script lang="ts" setup>
@@ -12,8 +13,9 @@
 // import CounterOptions from './components/CounterOptions.vue';
 // import CounterCompositions from './components/CounterCompositions.vue';
 // import ExampleSelective from './components/ExampleSelective.vue';
+// import ExampleFor from './components/ExampleFor.vue';
+import ClassBind from './components/ClassBind.vue';
 
-import ExampleFor from './components/ExampleFor.vue';
 </script>
 
 <style>
