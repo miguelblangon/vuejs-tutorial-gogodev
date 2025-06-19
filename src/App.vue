@@ -6,7 +6,9 @@
   <!-- <ExampleSelective /> -->
   <!-- <ExampleFor /> -->
   <!-- <ClassBind /> -->
-<ClassOn />
+  <!-- <ClassOn /> -->
+   <ModelForm />
+
 </template>
 
 <script lang="ts" setup>
@@ -16,7 +18,8 @@
 // import ExampleSelective from './components/ExampleSelective.vue';
 // import ExampleFor from './components/ExampleFor.vue';
 // import ClassBind from './components/ClassBind.vue';
-import ClassOn from './components/ClassOn.vue';
+// import ClassOn from './components/ClassOn.vue';
+import ModelForm from './components/ModelForm.vue';
 </script>
 
 <style>
