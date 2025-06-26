@@ -7,8 +7,8 @@
   <!-- <ExampleFor /> -->
   <!-- <ClassBind /> -->
   <!-- <ClassOn /> -->
-   <ModelForm />
-
+  <!-- <ModelForm /> -->
+  <!-- <EjercicioTeacher /> -->
 </template>
 
 <script lang="ts" setup>
@@ -19,7 +19,8 @@
 // import ExampleFor from './components/ExampleFor.vue';
 // import ClassBind from './components/ClassBind.vue';
 // import ClassOn from './components/ClassOn.vue';
-import ModelForm from './components/ModelForm.vue';
+// import ModelForm from './components/ModelForm.vue';
+// import EjercicioTeacher from './components/Ejercicios/EjercicioTeacher.vue';
 </script>
 
 <style>
