@@ -9,6 +9,9 @@
   <!-- <ClassOn /> -->
   <!-- <ModelForm /> -->
   <!-- <EjercicioTeacher /> -->
+  <!-- <CicloDeVidaComponente /> -->
+   <!-- <PostList /> -->
+   
 </template>
 
 <script lang="ts" setup>
@@ -21,6 +24,8 @@
 // import ClassOn from './components/ClassOn.vue';
 // import ModelForm from './components/ModelForm.vue';
 // import EjercicioTeacher from './components/Ejercicios/EjercicioTeacher.vue';
+// import CicloDeVidaComponente from './components/CicloDeVidaComponente.vue';
+//  import PostList from './components/CominicacionVertical/Descendente/PostList.vue';
 </script>
 
 <style>
