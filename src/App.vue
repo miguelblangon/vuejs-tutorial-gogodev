@@ -10,11 +10,13 @@
   <!-- <ModelForm /> -->
   <!-- <EjercicioTeacher /> -->
   <!-- <CicloDeVidaComponente /> -->
-   <!-- <PostList /> -->
-   
+  <!-- <PostList /> -->
+ <!-- <DatosComputadosOptions/> -->
+<DatosComputadosComposition/>
 </template>
 
 <script lang="ts" setup>
+
 // import PostContainer from './components/PostContainer.vue';
 // import CounterOptions from './components/CounterOptions.vue';
 // import CounterCompositions from './components/CounterCompositions.vue';
@@ -26,6 +28,8 @@
 // import EjercicioTeacher from './components/Ejercicios/EjercicioTeacher.vue';
 // import CicloDeVidaComponente from './components/CicloDeVidaComponente.vue';
 //  import PostList from './components/CominicacionVertical/Descendente/PostList.vue';
+//import DatosComputadosOptions from './components/DatosComputadosOptions.vue';
+import DatosComputadosComposition from './components/DatosComputadosComposition.vue';
 </script>
 
 <style>
