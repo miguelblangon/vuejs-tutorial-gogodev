@@ -1,13 +1,13 @@
 <template>
 <div>
-    <div>Nombre: <input type="text"/></div>
-    <div>Precio <input type="number" v-model="precio"/></div>
-    <div>Iva <input type="number" v-model="iva"/></div>
+    <div><label v-boostrap-size:lg>Nombre: </label>  <input type="text"/></div>
+    <div><label v-boostrap-size:md>Precio </label>  <input type="number" v-model="precio"/></div>
+    <div><label v-custom-font.xxl.blue>Iva </label>  <input type="number" v-model="iva"/></div>
     
     
     
-    <p>Sin iva {{ precio }}</p>
-     <p>con iva: {{ conIva }}</p> 
+    <p v-font-size>Sin iva {{ precio }}</p>
+     <p v-custom-size="100">con iva: {{ conIva }}</p> 
 </div>
 </template>
 

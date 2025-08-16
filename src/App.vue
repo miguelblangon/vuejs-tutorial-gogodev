@@ -13,7 +13,7 @@
   <!-- <PostList /> -->
   <!-- <DatosComputadosOptions/> -->
   <!-- <DatosComputadosComposition/> -->
-  <!-- <EjercicioDatosComputados/> -->
+  <EjercicioDatosComputados/>
 </template>
 
 <script lang="ts" setup>
@@ -30,7 +30,7 @@
 // import PostList from './components/CominicacionVertical/Descendente/PostList.vue';
 // import DatosComputadosOptions from './components/DatosComputadosOptions.vue';
 // import DatosComputadosComposition from './components/DatosComputadosComposition.vue';
-// import EjercicioDatosComputados from './components/Ejercicios/EjercicioDatosComputados.vue';
+import EjercicioDatosComputados from './components/Ejercicios/EjercicioDatosComputados.vue';
 
 </script>
 
