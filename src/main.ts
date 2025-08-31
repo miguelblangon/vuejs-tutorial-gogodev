@@ -1,5 +1,15 @@
 import { createApp } from 'vue'
 import App from './App.vue'
+//esto seria para poner a disposicion el framework de boostrap y poder usar sus clases como tal
+import "bootstrap/dist/css/bootstrap.min.css"
+import "bootstrap"
+
+/**
+ * Comandos para instalar bootstrap: 
+ * npm install --save bootstrap
+ * npm install --save @popperjs/core
+ */
+
 
 const app= createApp(App)
 //directivas personalizadas
